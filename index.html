@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Overlay untuk tombol mulai */
+        #overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            cursor: pointer;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 350px;
+            width: 90%;
+            position: relative;
+        }
+
+        .photo-frame {
+            width: 100%;
+            height: 250px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            border: 5px solid #000000;
+            background: #eee;
+        }
+
+        .photo-frame img, .photo-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        h1 {
+            color: #000000;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .heart {
+            color: #ffd500;
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="overlay" onclick="mulai()">
+        <h2>Buka buruan anjing 🎁</h2>
+    </div>
+
+    <div class="container">
+        <div class="photo-frame">
+            <video autoplay loop muted playsinline>
+                <source src="jembut.mp4" type="video/mp4">
+            </video>
+        </div>
+        <h1>Selamat Ulang Tahun Dwi KNTL! 🎂</h1>
+        <p>
+            Semoga harimu penuh dengan jembut kebahagiaan, tawa bwahahahah, dan semua hal baik yang kamu impikan. Terima kasih sudah menjadi sosok yang luar biasa! beliin gw mobil wi!
+        </p>
+        <div class="heart">🖕✨🖕</div>
+    </div>
+
+    <audio id="lagu" loop>
+        <source src="videoplayback" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function mulai() {
+            // Sembunyikan overlay
+            document.getElementById('overlay').style.display = 'none';
+            // Putar lagu
+            var audio = document.getElementById('lagu');
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>
